@@ -84,7 +84,7 @@ programa de governança (Art. 50).
 
 ## Materiais Gerados (Estúdio do NotebookLM)
 - **Mapa mental** — organizou o tema em 5 pilares a partir das 5 fontes:
-  ![Mapa mental](mapa-mental.png)
+   ![Mapa mental](NotebookLM_Mind_Map.png)
 - **Apresentação executiva "Escudo Corporativo para PMEs"** — [apresentacao-pmes.pdf](apresentacao-pmes.pdf)
 
 ## Link do Notebook
